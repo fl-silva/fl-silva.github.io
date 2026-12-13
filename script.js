@@ -36,9 +36,10 @@ const CLIENTES = {
   saodomingos: 'Grupo São Domingos', ceramicatorres: 'Cerâmica Torres', soaco: 'Soaço', quartzblue: 'Quartzblue',
   cgirs: 'Consórcio de Gestão Integrada de Resíduos Sólidos Região Metropolitana de Sobral', sin: 'Sistema de Transmissão Nordeste',
   wm: 'WM', eap: 'EAP', agility: 'Agility Telecom', indoor: 'Indoor Channel', timbauba: 'Estufa Timbaúba',
+  ulibee: 'Uli Bee', criatel: 'Criatel', viasapiens: 'Faculdade ViaSapiens',
 };
 document.getElementById('logos').innerHTML = Object.entries(CLIENTES).map(([arq, nome]) =>
-  `<li><img src="img/clientes/${arq}.webp" alt="${nome}" loading="lazy"></li>`).join('');
+  `<li><img src="img/clientes/${arq}.webp?v=2" alt="${nome}" loading="lazy"></li>`).join('');
 
 document.querySelectorAll('[data-wa]').forEach(a => { a.href = wa(a.dataset.wa); });
 
