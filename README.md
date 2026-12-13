@@ -1,7 +1,7 @@
 # F L Silva – Segurança do Trabalho
 
 Landing page que leva o visitante ao WhatsApp. Site estático, publicado pelo GitHub Pages:
-https://rhuannunes21.github.io/flsilva/
+https://rhuannunes21.github.io/fl_silva/
 
 - `index.html`: textos e seções
 - `style.css`: aparência
