@@ -1,4 +1,4 @@
-# F L Silva – Segurança do Trabalho
+# FL Silva – Segurança do Trabalho
 
 Landing page que leva o visitante ao WhatsApp. Site estático, publicado pelo GitHub Pages:
 https://fl-silva.github.io/
